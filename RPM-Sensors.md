@@ -1,3 +1,5 @@
+Status  ![status](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Status%20-%20Implementation%20Finished.jpg)
+
 RPM sensors allow Telemetry Data for one or more sensors to be send back to the Tx where it can be displayed and logged.
 
 They are useful for understanding engine RPM, Clutch RPM and Blade RPM.
