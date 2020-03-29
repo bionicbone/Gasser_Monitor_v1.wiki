@@ -6,7 +6,7 @@ First, it is essential that we cut a track on the Teensy that allows power from 
 
 **NOTE:** Although the Teensy v3.2 can be powered by 3.6v - 6v for this project I recommend 5v - 5.1v because some sensor we will use require a maximum of 5v
 
-Then the basic connection requirements will be like this
+Then the basic powering and telemetry connection requirements will be like this
 ![Teensy - Power SBUS S.PORT Connections](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Teensy%20Power%20SBUS%20SPORT%20connections.jpg)
 
 If you are struggling for a 5v power supply then I recommend anything like this, they are cheep and will provide enough power for all the sensors currently planned.
