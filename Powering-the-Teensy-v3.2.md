@@ -4,5 +4,8 @@ First, it is essential that we cut a track on the Teensy that allows power from 
 
 ![Teensy Power - Cut USB Track](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Teensy%20Power%20Cut%20Track.jpg)
 
+Then the basic connection requirements will be like this
+![Teensy - Power SBUS S.PORT Connections](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Teensy%20Power%20SBUS%20SPORT%20connections.jpg)
 
-https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Teensy%20Power%20Cut%20Track.jpg 
+If you are struggling for a 5v power supply then I recommend anything like this, they are cheep and will provide enough power for all the sensors currently planned.
+![5v Power - Banggood 5v BEC](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Cheep%205v%20BEC.jpg)
