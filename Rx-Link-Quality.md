@@ -15,9 +15,13 @@ This is an example for the BFP% output, the @bionicbone method of determining th
 
 ![LQ BFP in All Channel Modes](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20BFP%20in%20all%20channel%20modes.jpg) 
 
-**Setting up the wave on the FrSky Transmitter (OpenTx 2.3.5)**
+**Setting up the wave for 8 channel mode or 16 channel one wave mode on the FrSky Transmitter (OpenTx 2.3.5)**
 
-**NOTE: The setup requires a mix linked to a logical switch and a logical switch linked to the mix channel**
+The one wave setup requires a single channel mix linked to a logical switch and a logical switch linked to the channel mix. This is perfect for the more common 8 channel mode (i.e. Tx bind in 8ch mode). For 16 channel mode (i.e. Tx bind in 16ch mode) this setup is OK, but due to how RF frames on FrSky are transmitted only 50% of all frames are checked and to cover that then each frame loss is doubled. In reality this probably would not be true at that precise time, for that reason in 16 channel mode it is recommended to use two waves.
+
+In the following screen shots we are using Channel 7 for the wave and logical switch 15. Technically this could be any channel from 1-8 in 8 channel mode and any channel from 1-16 in 16 channel mode.
+
+**NOTE: The Teensy will automatically determine the correct mode and channel(s) used.**
 
 ![LQ Tx Wave Setup Mix](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Wave%20Setup%20Mix.jpg)
 
@@ -26,3 +30,18 @@ This is an example for the BFP% output, the @bionicbone method of determining th
 When complete the selected channel output should move from fully off to fully on over a period of 2 seconds and then move from fully on to fully off over another 2 seconds.
 
 ![LQ Tx Wave Setup Channel Check](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Wave%20Setup%20Channel%20Check.jpg)
+
+
+**Setting up the second wave for 16 channel mode on the FrSky Transmitter (OpenTx 2.3.5)**
+
+For 16 channel mode with two waves then we need to follow the instructions above to place a wave on one channel between channels 1-8.
+
+Then copy that channel mix to another channel in the block of channels 9-16.
+
+**NOTE: There is no need to create another logical switch, in fact it is better to use the same logical switch as the first wave to ensure they are in sync.
+
+![LQ Tx Wave Setup Mix Copy](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Wave%20Setup%20Mix%20Copy.jpg)
+
+When complete both channel outputs should move from fully off to fully on over a period of 2 seconds and then move from fully on to fully off over another 2 seconds. **Remember there must be one in channels 1-8 and another in channel 9-16!**
+
+![LQ Tx Setup Channel Check Copy](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Wave%20Setup%20Channel%20Check%20Copy.jpg)
