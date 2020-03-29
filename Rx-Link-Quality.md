@@ -51,4 +51,5 @@ When complete both channel outputs should move from fully off to fully on over a
 
 TODO - Add understanding of how the read the initial BFP values, i.e. 16ch mode with 2 waves etc.
 TODO - Add some live samples of in flight tests to show what good data looks like.
-TODO - Add some samples of warning levels etc.  
+TODO - Add some samples of warning levels etc.
+TODO - Add Tx telemetry setup  once all values have been tested and added.  
