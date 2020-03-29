@@ -1,7 +1,12 @@
 Status  ![status](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Status%20-%20Design%20Testing%20Started.jpg)
 
-Rx Link Quality analysis can be achieved using the basic wiring and is designed to analyse the data presented on the SBUS output of the Rx. Using this data, and when the Tx is set up to send a known wave signal on an unused channel, we can determine many things that link to the quality of the RF signal and understand what data any flight controller is receiving. It should be considered as an end-to-end quality indicator (i.e. Tx to Rx output). 
+Rx Link Quality analysis can be achieved using the basic wiring and is designed to analyse the data presented on the SBUS output of the Rx. Using this data, and when the Tx is set up to send a known wave signal on an unused channel, we can determine many things that link to the quality of the RF signal and understand what data any flight controller is receiving. It should be considered as an end-to-end quality indicator (i.e. Tx to Rx output).
 
+**Measurement Methodology**
+
+![](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20BFP%20Methodology.jpg) 
+
+Using this methodology we can detect:-
 * Lock outs (i.e. SBUS not updating servos) and length of lock out in ms.
 * Actual Quality of the link from Tx to Rx as a percentage of last 100 frames @bionicbone method
 * Actual SBUS refresh rates being achieved
