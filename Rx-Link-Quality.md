@@ -22,3 +22,7 @@ This is an example for the BFP% output, the @bionicbone method of determining th
 ![LQ Tx Wave Setup Mix](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Wave%20Setup%20Mix.jpg)
 
 ![LQ Tx Wave Setup Logical Switch](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Wave%20Setup%20Logical%20Switch.jpg)
+
+When complete the selected channel output should move from fully off to fully on over a period of 2 seconds and then move from fully on to fully off over another 2 seconds.
+
+![LQ Tx Wave Setup Channel Check](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Wave%20Setup%20Channel%20Check.jpg)
