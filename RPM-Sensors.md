@@ -19,3 +19,9 @@ Making an RPM Sensor
 Designing how they will fit to your model
 
 ![RPM Sensor Operation with the magnet](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Sensor%20Fitting%20with%20Magnets.jpg)
+
+Practical fitting examples
+
+![RPM Clutch Sensor](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Clutch%20Sensor.jpg)
+
+![RPM Charging Dog Sensor](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Charging%20Dog%20Sensor.jpg)
