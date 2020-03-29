@@ -6,13 +6,10 @@ Here is an example whereby we can see at what point the clutch bites and if the 
 ![RPM Clutch Analysis](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Clutch%20Analysis.jpg)
 
 Wiring an RPM Sensor to the Teensy
-![Teensy RPM Connections]
-(https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Teensy%20RPM%20Connections.jpg)
+![Teensy RPM Connections](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Teensy%20RPM%20Connections.jpg)
 
 Making an RPM Sensor
-![RPM Sensor Connections]
-(https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Sensor%20Connections.jpg)
+![RPM Sensor Connections](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Sensor%20Connections.jpg)
 
 Design the Fitting
-![RPM Sensor Operation with the magnet]
-(https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Sensor%20Fitting%20with%20Magnets.jpg)
+![RPM Sensor Operation with the magnet](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Sensor%20Fitting%20with%20Magnets.jpg)
