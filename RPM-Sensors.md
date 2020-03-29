@@ -27,3 +27,6 @@ Practical fitting examples
 ![RPM Clutch Sensor](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Clutch%20Sensor.jpg)
 
 ![RPM Charging Dog Sensor](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Charging%20Dog%20Sensor.jpg)
+
+Setting up the Frsky Radio (using companion)
+![RPM Tx Settings](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Tx%20Telemetry%20Setup.jpg)
