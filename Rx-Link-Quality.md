@@ -16,8 +16,6 @@ Using this methodology we can detect:-
 
 This is an example for the BFP% output, the @bionicbone method of determining the lost frames (or other issues) that create a situation where the SBUS has not received one or more updates on the SBUS output of the Rx.
 
-**NOTE: The last two charts here is one reason why this part of the project is still in testing, I believe the estimation of the second wave can be better to reduce those significant drops in the LQ BFP% indicator.**
-
 ![LQ BFP in All Channel Modes-Test3](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20BFP%20in%20all%20channel%20modes-Test3.jpg) 
 
 **Setting up the wave for 8 channel mode or 16 channel one wave mode on the FrSky Transmitter (OpenTx 2.3.5)**
