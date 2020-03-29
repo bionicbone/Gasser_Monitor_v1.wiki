@@ -13,7 +13,7 @@ Wiring an RPM Sensor to the Teensy
 
 Making an RPM Sensor
 
-**NOTE: Each face of the sensor can detect the magnet, one side of the A3144 sensor detects the north face of the magnet and the other side of the A3144 sensor detects the south side of the magnet. Remember to check consider this while making the sensor and placing the magnet the correct way round! ***
+**NOTE: Each face of the sensor can detect the magnet, one side of the A3144 sensor detects the north face of the magnet and the other side of the A3144 sensor detects the south side of the magnet. Remember to check consider this while making the sensor and placing the magnet the correct way round!**
 
 ![RPM Sensor Connections](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Sensor%20Connections.jpg)
 
