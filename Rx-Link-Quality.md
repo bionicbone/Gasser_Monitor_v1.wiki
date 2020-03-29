@@ -50,5 +50,5 @@ When complete both channel outputs should move from fully off to fully on over a
 ![LQ Tx Setup Channel Check Copy](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Wave%20Setup%20Channel%20Check%20Copy.jpg)
 
 TODO - Add understanding of how the read the initial BFP values, i.e. 16ch mode with 2 waves etc.
-TODO - Add some live samples of in flight tests to show what good data looks like
+TODO - Add some live samples of in flight tests to show what good data looks like.
 TODO - Add some samples of warning levels etc.  
