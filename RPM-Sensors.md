@@ -16,6 +16,6 @@ Making an RPM Sensor
 ![RPM Sensor Connections](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Sensor%20Connections.jpg)
 
 
-Design the Fitting
+Designing how they will fit to your model
 
 ![RPM Sensor Operation with the magnet](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/RPM%20Sensor%20Fitting%20with%20Magnets.jpg)
