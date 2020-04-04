@@ -21,8 +21,8 @@ This is an example for the BFP% output, the @bionicbone method of determining th
 
 **SBUS 16 Channel Frame Sync Errors**
 
-FrSky D16 presents 16 channels on the SBUS regardless of 8 or 16 channel mode, in 8 channel mode channels 9-16 just report 0 (most of the time). However, when operating in 16 channel mode only 8 channels are updated in any one SBUS frame. Therefore when channels 1-8 are updated then channel 9-16 are held, and then on the next frame channels 1-8 hold their values while channels 9-16 are updated etc. This should repeat normally. However, testing the X4RSB running on v2.1.0 firmware it was noted that intermittently both channels are updated, or both are not updated (lost frame or OpenTx timer issue). After either of these events the next frame could either a 1-8 or 9-16 update regardless of which set would be considered to be next using any form of logic. Because of this intermittently we need to re-sync the next expected frame to be received.
-
+FrSky D16 presents 16 channels on the SBUS regardless of 8 or 16 channel mode, in 8 channel mode channels 9-16 just report 0 (most of the time) and all 16 channels are updated every 9ms (on average). However, when operating in 16 channel mode only 8 channels are updated in any one SBUS frame. Therefore when channels 1-8 are updated then channel 9-16 are held, and then on the next frame channels 1-8 hold their values while channels 9-16 are updated etc. This should repeat normally, thus every frame is updated every 18ms. However, testing the X4RSB running on v2.1.0 firmware it was noted that intermittently both channels are updated, or both are not updated (lost frame or OpenTx timer issue). After either of these events the next frame could either a 1-8 or 9-16 update regardless of which set would be considered to be next using any form of logic. Because of this intermittently we need to re-sync the next expected frame to be received.
+Here is an example:-
 ![LQ Sync 16ch 2 Wave Success](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Sync16ch%202%20Wave%20Success.jpg)
 
 In test the following Rx have the following results:-
