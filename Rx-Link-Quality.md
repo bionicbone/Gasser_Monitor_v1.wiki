@@ -26,10 +26,11 @@ Here is an example:-
 ![LQ Sync 16ch 2 Wave Success](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Sync16ch%202%20Wave%20Success.jpg)
 
 In test the following Rx have the following results:-
-* X4RSB > 98%
+* X4RSB > 98% Frames are in sync
 
 
-TODO add screen shots
+TODO add more Rx test results
+TODO write up that if success is <98% it triggers an error code that is sent via telemetry so it can be detected.
 
 **Setting up the wave for 8 channel mode or 16 channel one wave mode on the FrSky Transmitter (OpenTx 2.3.5)**
 
