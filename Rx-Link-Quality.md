@@ -10,6 +10,7 @@ Using this methodology we can detect:-
 * Lock outs (i.e. SBUS not updating servos) and length of lock out in ms.
 * Actual Quality of the link from Tx to Rx as a percentage of last 100 frames @bionicbone method
 * Actual SBUS refresh rates being achieved
+* SBUS 16 channel Frame Sync Errors
 * Lost Frames indicated by Rx as a percentage of last 100 frames as per "Tadango method"
 * Number of potential Fail Safes as indicated by Rx
 * Capable 8 channel or 16 channel monitoring
@@ -17,6 +18,13 @@ Using this methodology we can detect:-
 This is an example for the BFP% output, the @bionicbone method of determining the lost frames (or other issues) that create a situation where the SBUS has not received one or more updates on the SBUS output of the Rx.
 
 ![LQ BFP in All Channel Modes-Test3](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20BFP%20in%20all%20channel%20modes-Test3.jpg) 
+
+**SBUS 16 Channel Frame Sync Errors**
+
+FrSky D16 presents 16 channels on the SBUS regardless of 8 or 16 channel mode. However, when operating in 16 channel mode only 8 channels are updated in any one SBUS frame. Therefore when channels 1-8 are updated then channel 9-16 are held, and then on the next frame channels 1-8 hold their values while channels 9-16 are updated etc. This should repeat normally.
+However, testing the X4RSB running on v2.1.0 firmware it was noted that intermittently both channels are updated, or both not updated (lost frame or OpenTx timer issue). After either of these events the next frame could either a 1-8 or 9-16 update.
+
+TODO add screen shots
 
 **Setting up the wave for 8 channel mode or 16 channel one wave mode on the FrSky Transmitter (OpenTx 2.3.5)**
 
