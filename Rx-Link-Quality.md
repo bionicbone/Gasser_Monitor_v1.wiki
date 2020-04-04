@@ -37,6 +37,19 @@ TODO add more Rx test results
 TODO write up that if success is <98% it triggers an error code that is sent via telemetry so it can be detected.
 
 
+
+**Frame Holds (Servo Holds)**
+
+When frame holds occur it means that the servo position is not updated, this data allows us to understand how long in milliseconds a set of channels either 1-8 or 9-16 fails to update.
+
+![LQ Hold 16ch 2 Wave Calculation](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Hold%2016ch%202%20Wave%20Calculation%20on%20ch1-8.jpg) 
+
+This data can be charted
+
+![LQ Hold 16ch 2 Wave Chart](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Hold%2016ch%202%20Wave%20Chart.jpg) 
+
+
+
 **Setting up the wave for 8 channel mode or 16 channel one wave mode on the FrSky Transmitter (OpenTx 2.3.5)**
 
 The one wave setup requires a single channel mix linked to a logical switch and a logical switch linked to the channel mix. This is perfect for the more common 8 channel mode (i.e. Tx bind in 8ch mode). For 16 channel mode (i.e. Tx bind in 16ch mode) this setup is OK, but due to how RF frames on FrSky are transmitted only 50% of all frames are checked and to cover that then each frame loss is doubled. In reality this probably would not be true at that precise time, for that reason in 16 channel mode it is recommended to use two waves.
