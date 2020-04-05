@@ -2,13 +2,13 @@ Status  ![status](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Do
 
 Rx Link Quality analysis can be achieved using the basic wiring and is designed to analyse the data presented on the SBUS output of the Rx. Using this data, and when the Tx is set up to send a known wave signal on an unused channel, we can determine many things that link to the quality of the RF signal and understand what data any flight controller is receiving. It should be considered as an end-to-end quality indicator (i.e. Tx to Rx output).
 
-**Measurement Methodology**
+## Measurement Methodology
 
 ![](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20BFP%20Methodology.jpg) 
 
 Using this methodology we can detect:-
-* Lock outs (i.e. SBUS not updating servos) and length of lock out in ms.
 * Actual Quality of the link from Tx to Rx as a percentage of last 100 frames @bionicbone method
+* Lock outs (i.e. SBUS not updating servos) and length of lock out in ms.
 * Actual SBUS refresh rates being achieved
 * SBUS 16 channel Frame Sync Errors
 * Lost Frames indicated by Rx as a percentage of last 100 frames as per "Tadango method"
@@ -18,7 +18,7 @@ Using this methodology we can detect:-
 
 
 
-**Setting up the wave for 8 channel mode or 16 channel one wave mode on the FrSky Transmitter (OpenTx 2.3.5)**
+## Setting up the wave for 8 channel mode or 16 channel one wave mode on the FrSky Transmitter (OpenTx 2.3.5)
 
 The one wave setup requires a single channel mix linked to a logical switch and a logical switch linked to the channel mix. This is perfect for the more common 8 channel mode (i.e. Tx bind in 8ch mode). For 16 channel mode (i.e. Tx bind in 16ch mode) this setup is OK, but due to how RF frames on FrSky are transmitted only 50% of all frames are checked and to cover that then each frame loss is doubled. In reality this probably would not be true at that precise time, for that reason in 16 channel mode it is recommended to use two waves.
 
@@ -35,7 +35,7 @@ When complete the selected channel output should move from fully off to fully on
 ![LQ Tx Wave Setup Channel Check](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Wave%20Setup%20Channel%20Check.jpg)
 
 
-**Setting up the second wave for 16 channel mode on the FrSky Transmitter (OpenTx 2.3.5)**
+## Setting up the second wave for 16 channel mode on the FrSky Transmitter (OpenTx 2.3.5)
 
 For 16 channel mode with two waves then we need to follow the instructions above to place a wave on one channel between channels 1-8.
 
@@ -58,14 +58,14 @@ TODO - Add some samples of warning levels etc.
 TODO - Add Tx telemetry setup  once all values have been tested and added.  
 
 
-**SBUS Link Quallity**
+## Rx Link Quality
 
 This is an example for the BFP% output, the @bionicbone method of determining the lost frames (or other issues) that create a situation where the SBUS has not received one or more updates on the SBUS output of the Rx.
 
 ![LQ BFP in All Channel Modes-Test3](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20BFP%20in%20all%20channel%20modes-Test3.jpg) 
 
 
-**SBUS 16 Channel Frame Sync Errors**
+## SBUS 16 Channel Frame Sync Errors
 
 FrSky D16 presents 16 channels on the SBUS regardless of 8 or 16 channel mode, in 8 channel mode channels 9-16 just report 0 (most of the time) and all 16 channels are updated every 9ms (on average). However, when operating in 16 channel mode only 8 channels are updated in any one SBUS frame. Therefore when channels 1-8 are updated then channel 9-16 are held, and then on the next frame channels 1-8 hold their values while channels 9-16 are updated etc. This should repeat normally, thus every frame (channel set 1-8 or 9-16) is updated every 18ms. However, testing the X4RSB running on v2.1.0 firmware it was noted that intermittently both channels are updated, or both are not updated (lost frame or OpenTx timer issue). After either of these events the next frame could be either a 1-8 or 9-16 update regardless of which set would be considered to be next using any form of logic. Because of this intermittently we need to re-sync the next expected frame to be received. 
 
@@ -83,7 +83,7 @@ TODO write up that if success is <98% it triggers an error code that is sent via
 
 
 
-**Frame Holds (Servo Holds)**
+## Frame Holds (Servo Holds)
 
 When frame holds occur it means that the servo position is not updated, this data allows us to understand how long in milliseconds a set of channels either 1-8 or 9-16 fails to update.
 
