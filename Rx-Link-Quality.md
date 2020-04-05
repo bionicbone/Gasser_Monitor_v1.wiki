@@ -17,6 +17,7 @@ Using this methodology we can detect:-
 
 
 
+
 **Setting up the wave for 8 channel mode or 16 channel one wave mode on the FrSky Transmitter (OpenTx 2.3.5)**
 
 The one wave setup requires a single channel mix linked to a logical switch and a logical switch linked to the channel mix. This is perfect for the more common 8 channel mode (i.e. Tx bind in 8ch mode). For 16 channel mode (i.e. Tx bind in 16ch mode) this setup is OK, but due to how RF frames on FrSky are transmitted only 50% of all frames are checked and to cover that then each frame loss is doubled. In reality this probably would not be true at that precise time, for that reason in 16 channel mode it is recommended to use two waves.
