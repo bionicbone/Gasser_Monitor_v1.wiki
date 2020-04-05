@@ -15,39 +15,6 @@ Using this methodology we can detect:-
 * Number of potential Fail Safes as indicated by Rx
 * Capable 8 channel or 16 channel monitoring
 
-This is an example for the BFP% output, the @bionicbone method of determining the lost frames (or other issues) that create a situation where the SBUS has not received one or more updates on the SBUS output of the Rx.
-
-![LQ BFP in All Channel Modes-Test3](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20BFP%20in%20all%20channel%20modes-Test3.jpg) 
-
-
-**SBUS 16 Channel Frame Sync Errors**
-
-FrSky D16 presents 16 channels on the SBUS regardless of 8 or 16 channel mode, in 8 channel mode channels 9-16 just report 0 (most of the time) and all 16 channels are updated every 9ms (on average). However, when operating in 16 channel mode only 8 channels are updated in any one SBUS frame. Therefore when channels 1-8 are updated then channel 9-16 are held, and then on the next frame channels 1-8 hold their values while channels 9-16 are updated etc. This should repeat normally, thus every frame (channel set 1-8 or 9-16) is updated every 18ms. However, testing the X4RSB running on v2.1.0 firmware it was noted that intermittently both channels are updated, or both are not updated (lost frame or OpenTx timer issue). After either of these events the next frame could be either a 1-8 or 9-16 update regardless of which set would be considered to be next using any form of logic. Because of this intermittently we need to re-sync the next expected frame to be received. 
-
-Here is an example of frame sync error on X4RSB v2.1.0:-
-![LQ Sync 16ch 2 Wave Success](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Sync16ch%202%20Wave%20Success.jpg)
-
-Why is this important? Well before we can consider monitoring 16 channel mode for Link Quality and Frame Holds it is essential we can 1) understand if we are using 8 channel or 16 channel mode.  2) understand which frame we should receive next. 
-
-In tests the following Rx had the following results:-
-* X4RSB > 98% Frames are in sync
-
-
-TODO add more Rx test results
-TODO write up that if success is <98% it triggers an error code that is sent via telemetry so it can be detected.
-
-
-
-**Frame Holds (Servo Holds)**
-
-When frame holds occur it means that the servo position is not updated, this data allows us to understand how long in milliseconds a set of channels either 1-8 or 9-16 fails to update.
-
-![LQ Hold 16ch 2 Wave Calculation](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Hold%2016ch%202%20Wave%20Calculation%20on%20ch1-8.jpg) 
-
-This data can be charted
-
-![LQ Hold 16ch 2 Wave Chart](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Hold%2016ch%202%20Wave%20Chart.jpg) 
-
 
 
 **Setting up the wave for 8 channel mode or 16 channel one wave mode on the FrSky Transmitter (OpenTx 2.3.5)**
@@ -82,6 +49,47 @@ When complete both channel outputs should move from fully off to fully on over a
 ![LQ Tx Setup Channel Check Copy](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Wave%20Setup%20Channel%20Check%20Copy.jpg)
 
 TODO - Add understanding of how the read the initial BFP values, i.e. 16ch mode with 2 waves etc.
+
 TODO - Add some live samples of in flight tests to show what good data looks like.
+
 TODO - Add some samples of warning levels etc.
+
 TODO - Add Tx telemetry setup  once all values have been tested and added.  
+
+
+**SBUS Link Quallity**
+
+This is an example for the BFP% output, the @bionicbone method of determining the lost frames (or other issues) that create a situation where the SBUS has not received one or more updates on the SBUS output of the Rx.
+
+![LQ BFP in All Channel Modes-Test3](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20BFP%20in%20all%20channel%20modes-Test3.jpg) 
+
+
+**SBUS 16 Channel Frame Sync Errors**
+
+FrSky D16 presents 16 channels on the SBUS regardless of 8 or 16 channel mode, in 8 channel mode channels 9-16 just report 0 (most of the time) and all 16 channels are updated every 9ms (on average). However, when operating in 16 channel mode only 8 channels are updated in any one SBUS frame. Therefore when channels 1-8 are updated then channel 9-16 are held, and then on the next frame channels 1-8 hold their values while channels 9-16 are updated etc. This should repeat normally, thus every frame (channel set 1-8 or 9-16) is updated every 18ms. However, testing the X4RSB running on v2.1.0 firmware it was noted that intermittently both channels are updated, or both are not updated (lost frame or OpenTx timer issue). After either of these events the next frame could be either a 1-8 or 9-16 update regardless of which set would be considered to be next using any form of logic. Because of this intermittently we need to re-sync the next expected frame to be received. 
+
+Here is an example of frame sync error on X4RSB v2.1.0:-
+![LQ Sync 16ch 2 Wave Success](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Sync16ch%202%20Wave%20Success.jpg)
+
+Why is this important? Well before we can consider monitoring 16 channel mode for Link Quality and Frame Holds it is essential we can 1) understand if we are using 8 channel or 16 channel mode.  2) understand which frame we should receive next. 
+
+In tests the following Rx had the following results:-
+* X4RSB > 98% Frames are in sync
+
+
+TODO add more Rx test results
+TODO write up that if success is <98% it triggers an error code that is sent via telemetry so it can be detected.
+
+
+
+**Frame Holds (Servo Holds)**
+
+When frame holds occur it means that the servo position is not updated, this data allows us to understand how long in milliseconds a set of channels either 1-8 or 9-16 fails to update.
+
+![LQ Hold 16ch 2 Wave Calculation](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Hold%2016ch%202%20Wave%20Calculation%20on%20ch1-8.jpg) 
+
+This data can be charted
+
+![LQ Hold 16ch 2 Wave Chart](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Hold%2016ch%202%20Wave%20Chart.jpg) 
+
+
