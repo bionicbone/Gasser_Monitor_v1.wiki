@@ -58,7 +58,7 @@ TODO - Add Tx telemetry setup  once all values have been tested and added.
 
 ## Rx Link Quality
 
-This is an example for the BFP% output, the @bionicbone method of determining the lost frames (or other issues) that create a situation where the SBUS has not received one or more updates on the SBUS output of the Rx.
+This is an example for the BFP% output, the @bionicbone method of determining the lost frames (or other issues) that creates a situation where the SBUS has not received one or more updates on the SBUS output of the Rx.
 
 ![LQ BFP in All Channel Modes-Test3](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20BFP%20in%20all%20channel%20modes-Test3.jpg) 
 
