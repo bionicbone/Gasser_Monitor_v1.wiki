@@ -108,6 +108,8 @@ When FrSky introduced v2 firmware they "beautified" the Lost Frame sensor. Basic
 
 There are so many types of data available in this part of the project. It may not be good to transmit them all over telemetry at the same time. In view of this one data stream has been created that is influenced by all the other data types. Here is a few examples of how it is influenced, but there could be a whole topic on this one.
 
+**NOTE: If a fail safe is indicated by the Rx then the E2EQ data will drop to Zero until it recovers**
+
 Review the following chart and the ones that follow it to see how each data stream has influenced the E2EQ value.
 
 ![LQ End to End Quality Indicator](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20End%20to%20End%20Quality%20Indicator.jpg)
