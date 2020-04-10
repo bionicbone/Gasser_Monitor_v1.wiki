@@ -97,3 +97,9 @@ This data can be charted
 Frsky quote 9ms refresh rates on ACCST, and on average that is correct. However, it is not perfect on all Rx. Here is an example of an X4R Rx on Firmware v2.1.0. As you can see there is a frequency where the frame rate is on of sync in a pattern. I do not know why this occurs and I know it has occurred since the early days so its nothing to actually be concerned about, but it is detectable. Note that it is coded so that this pattern influences the End to End SBUS Quality indicator since it is expected that not all Rx will do this and thus the quality indicator should be better on those Rx.
 
 ![LQ SBUS Frame Rates](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20SBUS%20Frame%20Rates.jpg)
+
+## Rx Lost Frame Indicator on v2.1.0 (and possibly above)
+
+When FrSky introduced v2 firmware they "beautified" the Lost Frame sensor. Basically changing it from signalling on every frame lost to only signalling if 4 consecutive frames are lost. this means it normally reads 100% OK. It is the is the reason I developed the BFP (@bionicbone) method based on SBUS signal quality.
+
+![LQ LFP on v2.1.0 firmware](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20LFP%20on%20v2.1.0%20firmware.jpg)
