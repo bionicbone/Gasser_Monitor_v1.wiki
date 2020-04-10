@@ -1,4 +1,4 @@
-Status  ![status](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Status%20-%20Design%20Testing%20Started.jpg)
+Status  ![status](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Status%20-%20Testing%20Implimentation%20Started.jpg)
 
 Rx Link Quality analysis can be achieved using the basic wiring and is designed to analyse the data presented on the SBUS output of the Rx. Using this data, and when the Tx is set up to send a known wave signal on an unused channel, we can determine many things that link to the quality of the RF signal and understand what data any flight controller is receiving. It should be considered as an end-to-end quality indicator (i.e. Tx to Rx output).
 
