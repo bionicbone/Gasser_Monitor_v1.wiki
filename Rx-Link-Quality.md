@@ -7,7 +7,7 @@ Rx Link Quality analysis can be achieved using the basic wiring and is designed 
 ![](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20BFP%20Methodology.jpg) 
 
 Using this methodology we can detect:-
-* Actual Quality of the link from Tx to Rx as a percentage of last 100 frames @bionicbone method (BFP)
+* Quality of the link from Tx to Rx as a percentage of last 100 frames @bionicbone method (BFP)
 * SBUS 16 channel Frame Sync Errors
 * Lock outs (i.e. SBUS not updating servos) and length of lock out in ms (MFH)
 * Actual SBUS refresh rates being achieved (SBL & SBH)
