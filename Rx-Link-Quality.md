@@ -103,3 +103,20 @@ Frsky quote 9ms refresh rates on ACCST, and on average that is correct. However,
 When FrSky introduced v2 firmware they "beautified" the Lost Frame sensor. Basically changing it from signalling on every frame lost to only signalling if 4 consecutive frames are lost. this means it normally reads 100% OK. It is the is the reason I developed the BFP (@bionicbone) method based on SBUS signal quality.
 
 ![LQ LFP on v2.1.0 firmware](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20LFP%20on%20v2.1.0%20firmware.jpg)
+
+## System End to End Quality Indicator
+
+There are so many types of data available in this part of the project. It may not be good to transmit them all over telemetry at the same time. In view of this one data stream has been created that is influenced by all the other data types. Here is a few examples of how it is influenced, but there could be a whole topic on this one.
+
+Review the following chart and the ones that follow it to see how each data stream has influenced the E2EQ value.
+
+![LQ End to End Quality Indicator](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20End%20to%20End%20Quality%20Indicator.jpg)
+
+![LQ End to End SBUS Frame Rate](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20End%20to%20End%20SBUS%20Frame%20Rate.jpg)
+
+![LQ End to End Frame Holds](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20End%20to%20End%20Frame%20Holds.jpg)
+
+![LQ End to End BFP Influence](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20End%20to%20End%20BFP%20influence.jpg)
+
+
+
