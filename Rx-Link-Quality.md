@@ -54,7 +54,7 @@ TODO - Add some live samples of in flight tests to show what good data looks lik
 
 TODO - Add some samples of warning levels etc.
 
-TODO - Add Tx telemetry setup  once all values have been tested and added.  
+TODO - Add Tx telemetry setup  once all values have been tested and decided which values will be available by default and which will need activating.  
 
 
 ## Rx Link Quality
