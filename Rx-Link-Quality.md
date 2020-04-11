@@ -40,7 +40,7 @@ For 16 channel mode with two waves then we need to follow the instructions above
 
 Then copy that channel mix to another channel in the block of channels 9-16.
 
-**NOTE: There is no need to create another logical switch, in fact it is better to use the same logical switch as the first wave to ensure they are in sync.
+**NOTE: There is no need to create another logical switch, in fact it is better to use the same logical switch as the first wave to ensure they are in sync.**
 
 ![LQ Tx Wave Setup Mix Copy](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Wave%20Setup%20Mix%20Copy.jpg)
 
@@ -48,15 +48,21 @@ When complete both channel outputs should move from fully off to fully on over a
 
 ![LQ Tx Setup Channel Check Copy](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Wave%20Setup%20Channel%20Check%20Copy.jpg)
 
+## Setting up the telemetry sensors on the FrSky Transmitter (OpenTx 2.3.5)
+
+** NOTE: There are so many sensors created here they may be changed, reduced or turned into optional for problem solving for the final project **
+
+![LQ Tx Telemetry Setup](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/LQ%20Tx%20Telemetry%20Setup.jpg)
+
+
 TODO - Add understanding of how the read the initial BFP values, i.e. 16ch mode with 2 waves etc.
 
 TODO - Add some live samples of in flight tests to show what good data looks like.
 
 TODO - Add some samples of warning levels etc.
 
-TODO - Add Tx telemetry setup  once all values have been tested and decided which values will be available by default and which will need activating.  
-
-
+ 
+ 
 ## Rx Link Quality
 
 This is an example for the BFP% output, the @bionicbone method of determining the lost frames (or other issues) that creates a situation where the SBUS has not received one or more updates on the SBUS output of the Rx.
