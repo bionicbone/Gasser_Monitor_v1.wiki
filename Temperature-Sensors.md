@@ -5,10 +5,20 @@ Sensors available are:
 * Canopy Temperature Sensor (good for indicating if a scale model needs more ventilation)
 * Engine / ESC Temperature Sensor (good for indicating if the Engine or ESC is being driven too hard)
 
-** Making the Sensors **
+Here is Engine Analysis
 
-TODO - Add information about the LM35 sensor and which pin numbers on the Teensy to use.
+![Temperature Sensor Analysis](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Temperature%20Sensor%20Analysis.jpg)
 
-** Setting up the Telemetry Sensors **
+We need to connect the 3 temperature sensors like this:
+
+![Teensy LM35 Temperature Connections](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Teensy%20LM35%20Temperature%20Connections.jpg)
+
+Wiring the Sensors
+
+![Temperature Sensor Connections](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Temperature%20Sensor%20Connections.jpg)
+
+
+**Setting up the Telemetry Sensors on the FrSky Taranis Tx (OpenTx 2.3.5)**
+
 ![Temperature Tx Telemetry Setup](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Temperature%20Tx%20Telemetry%20Setup.jpg)
 
