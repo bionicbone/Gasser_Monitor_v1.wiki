@@ -1,3 +1,5 @@
+Status ![status](https://github.com/bionicbone/Gasser_Monitor_v1/blob/master/Documentation/Status%20-%20Implementation%20Finished.jpg)
+
 We have the option to add up to 3 temperature sensors which will transmit data over telemetry for logging on the Taranis.
 
 Sensors available are:
