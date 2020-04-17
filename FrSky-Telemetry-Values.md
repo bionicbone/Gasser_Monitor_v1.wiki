@@ -5,7 +5,7 @@ NOTE: You may detect some extra data that is used during testing, however this i
 Currently we have the following that you may find useful. Eventually LUA scripting will automatically change the sensor name on the Taranis, however for now that is a manual exercise.
 
 SensorID | ist | Name | Description
----------|-----|-------------------
+---------|-----|------|-------------
    5100  | 19  | ERR  | Error - Info / Error Number (see error page)
    5101  | 19  | ErrD | Error - Info / Error Extra (see error page)
    5102  | 19  | TFC  | SBUS - Total SBUS Frames Received (*1000)
