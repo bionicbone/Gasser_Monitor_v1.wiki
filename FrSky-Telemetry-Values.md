@@ -6,7 +6,7 @@ Currently we have the following that you may find useful. Eventually LUA scripti
 
 SensorID | ist | Name | Description
 ---------|-----|------|-------------
-   0300  | 2   | Cels | FrSky FLVSS Sensor attached with default Sensor ID on the S.PORT
+   0300  | 2   | Cels | FrSky MLVSS or FLVSS Sensor attached with default Sensor ID on the S.PORT
    XXXX  | X   | Cel1 | Calculated from Cels
    XXXX  | X   | Cel2 | Calculated from Cels
    XXXX  | X   | Cel3 | Calculated from Cels (if required)
