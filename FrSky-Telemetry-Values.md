@@ -6,6 +6,11 @@ Currently we have the following that you may find useful. Eventually LUA scripti
 
 SensorID | ist | Name | Description
 ---------|-----|------|-------------
+   0300  | 2   | Cels | FrSky FLVSS Sensor attached with default Sensor ID on the S.PORT
+   XXXX  | X   | Cel1 | Calculated from Cels
+   XXXX  | X   | Cel2 | Calculated from Cels
+   XXXX  | X   | Cel3 | Calculated from Cels (if required)
+   XXXX  | X   | Cel4 | Calculated from Cels (if required)
    5100  | 19  | ERR  | Error - Info / Error Number (see error page)
    5101  | 19  | ErrD | Error - Info / Error Extra (see error page)
    5102  | 19  | TFCK | SBUS - Total SBUS Frames Received (*1000)
